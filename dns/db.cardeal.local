@@ -1,0 +1,12 @@
+; VM1 - /var/named/db.cardeal.local (zona direta)
+$TTL 86400
+@       IN SOA ns1.cardeal.local. admin.cardeal.local. (
+            2026112901 604800 86400 2419200 86400 )
+@       IN NS  ns1.cardeal.local.
+@       IN MX  10 mail.cardeal.local.
+@       IN A   192.168.10.10
+ns1     IN A   192.168.10.1
+gateway IN A   192.168.10.1
+www     IN A   192.168.10.10
+files   IN A   192.168.10.10
+mail    IN A   192.168.10.20

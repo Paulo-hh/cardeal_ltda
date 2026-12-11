@@ -1,0 +1,15 @@
+Scripts e configurações - Cardeal Ltda
+Grupo: Paulo Henrique Hoff e Valtair Augusto - UFPel - Redes de Computadores
+
+VM1: gateway/ -> dns/ -> dhcp/
+VM2: servidores/ -> web/ -> samba/ -> email/
+VM3: cliente/testes.sh
+
+Executar cada script dentro da sua pasta: sudo bash nome-do-script.sh
+(cliente/testes.sh roda sem sudo). Funcionam mesmo em terminal fish, pois usam bash.
+Pacotes - VM1: bind iptables kea | VM2: apache samba postfix dovecot bind curl
+VM3: bind curl smbclient wireshark-cli
+
+Os scripts consolidam os comandos usados passo a passo na implantação.
+Eles não foram reexecutados em conjunto, em máquinas limpas.
+Os nomes das placas (enp0s3/enp0s8) podem variar em outra instalação.
